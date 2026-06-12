@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='utf-8'?>
+<package xmlns="http://www.idpf.org/2007/opf" unique-identifier="id" version="3.0" prefix="rendition: http://www.idpf.org/vocab/rendition/#">
+  <metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:opf="http://www.idpf.org/2007/opf">
+    <meta property="dcterms:modified">2026-06-12T14:28:22Z</meta>
+    <meta name="generator" content="Ebook-lib 0.19.0"/>
+    <dc:identifier id="id">20260612142822</dc:identifier>
+    <dc:title>तुषार वर्णन</dc:title>
+    <dc:language>ne</dc:language>
+    <dc:creator id="creator">लक्ष्मीप्रसाद देवकोटा</dc:creator>
+    <dc:date>2026-06-12T14:28:22Z</dc:date>
+    <dc:publisher>Sahityaras</dc:publisher>
+    <meta name="source_publisher" content="नेपाल सांस्कृतिक संघ"></meta>
+    <meta name="source_edition" content="पहिलो"></meta>
+    <meta name="source_year" content="२०५९"></meta>
+    <meta name="source_isbn" content=""></meta>
+    <meta name="book_about" content="प्रकृतिको नियमभित्र जाडो र गर्मी यी दुई चक्र निरन्तर चलिरहन्छन् । तीमध्ये– हिउँ, तुषारो र कुइरो अनि तिनको रूपान्तरणको विभिन्न अवस्थाले– माटो, पानी, हावा र प्राणी मात्रमा पार्ने प्रभावलाई हिमवत् संस्कृतिका जरासम्म पुगेर स्वर्ग र पृथ्विलाई जोड्ने जमर्को एकातर्फ गरिएको छ भने– अर्कोतर्फ एक शताब्दी भन्दा बढीदेखि चली आएको तात्कालिन क्रूर शासकहरु र जर्जर हुन लागेको तिनका शासन– प्रणालीका तीखा सुईराका घोचाईको पीडा, सहिसाध्य नभएर म्लान बन्न पुगेको नेपाली समाजको दारुण अवस्थाको पनि चित्रण यसमा पाइन्छ ।&#10;—भीमनाथ घिमिरे"></meta>
+    <meta name="book_genre" content="खण्डकाव्य"></meta>
+    <meta name="book_slug" content="tushar-barnan"></meta>
+    <meta name="cover" content="cover-img"></meta>
+  </metadata>
+  <manifest>
+    <item href="styles/global.css" id="static_0" media-type="text/css"/>
+    <item href="images/cover.jpg" id="cover-img" media-type="image/jpeg" properties="cover-image"/>
+    <item href="cover.xhtml" id="cover" media-type="application/xhtml+xml"/>
+    <item href="text/coverpage.xhtml" id="chapter_0" media-type="application/xhtml+xml"/>
+    <item href="fonts/BhotoSerifDevanagari-VF.ttf" id="static_1" media-type="application/font-sfnt"/>
+    <item href="text/titlepage.xhtml" id="chapter_1" media-type="application/xhtml+xml"/>
+    <item href="images/saras_logo.png" id="static_2" media-type="image/png"/>
+    <item href="text/copyrightpage.xhtml" id="chapter_2" media-type="application/xhtml+xml"/>
+    <item href="text/tocpage.xhtml" id="chapter_3" media-type="application/xhtml+xml"/>
+    <item href="text/spashtikarana.xhtml" id="chapter_4" media-type="application/xhtml+xml"/>
+    <item href="text/dui-shabda.xhtml" id="chapter_5" media-type="application/xhtml+xml"/>
+    <item href="text/mero-bhannu.xhtml" id="chapter_6" media-type="application/xhtml+xml"/>
+    <item href="text/tushar-barnan.xhtml" id="chapter_7" media-type="application/xhtml+xml"/>
+    <item href="toc.ncx" id="ncx" media-type="application/x-dtbncx+xml"/>
+    <item href="nav.xhtml" id="nav" media-type="application/xhtml+xml" properties="nav"/>
+  </manifest>
+  <spine toc="ncx">
+    <itemref idref="chapter_0"/>
+    <itemref idref="chapter_1"/>
+    <itemref idref="chapter_2"/>
+    <itemref idref="chapter_3"/>
+    <itemref idref="chapter_4"/>
+    <itemref idref="chapter_5"/>
+    <itemref idref="chapter_6"/>
+    <itemref idref="chapter_7"/>
+  </spine>
+</package>
